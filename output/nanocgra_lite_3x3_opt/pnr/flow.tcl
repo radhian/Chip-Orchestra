@@ -185,6 +185,7 @@ exec python3 [file join $OUT pnr check_d04_pg.py] \
     [file join $OUT pnr nanocgra_lite_3x3_opt.def]
 exec python3 [file join $OUT scripts repair_powered_netlist.py] \
     --verilog [file join $OUT pnr nanocgra_lite_3x3_opt.pnr.pwr.v] \
-    --def-file [file join $OUT pnr nanocgra_lite_3x3_opt.def] --check
+    --def-file [file join $OUT pnr nanocgra_lite_3x3_opt.def] \
+    --cdl [file join $SCDIR cdl gf180mcu_fd_sc_mcu7t5v0.cdl] --check
 write_marker [file join $RPT flow.complete] "OPENROAD_FLOW_COMPLETED"
 puts "FLOW_DONE"

@@ -1,9 +1,17 @@
 # D04 LVS Status
 
-> December 19, 2026: The pass documented below is historical and predates the
-> December powered-netlist correction. Fresh LVS for the current export remains
-> pending. See `powered_netlist_correction_2026-12-19.md` for current validation
-> and limitations; do not use the older pass as signoff for the corrected export.
+## Current result ? December 19, 2026
+
+**PASS: fresh extraction and hierarchical transistor-level LVS match uniquely.**
+The corrected export includes the 268 physical-cell well-pin connections
+required by official CDL. Netgen reports 5,362 top-level devices and 5,367 nets
+on both sides. The submitted GDS is unchanged.
+
+Fresh logs, comparison, input hashes and markers: `2026-12-19/`.
+See `powered_netlist_correction_2026-12-19.md` for reproduction and scope.
+This does not assess or strengthen the physical PDN.
+
+## Historical September result
 
 Date: 2026-09-03  
 Design: `output/nanocgra_lite_3x3_opt`  

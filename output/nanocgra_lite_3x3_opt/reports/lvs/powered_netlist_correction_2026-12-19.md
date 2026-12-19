@@ -1,51 +1,47 @@
-# D04 powered-netlist correction — December 19, 2026
+# D04 powered-netlist correction ? December 19, 2026
 
-Status: main's explicit supply export checked; fresh LVS pending.
+Status: **fresh LVS PASS ? circuits match uniquely.**
 
-The previous powered Verilog omitted VDD/VSS on 8,564 instances, starting
-with `repeater1` and including CTS buffers and physical fillers. The final
-routed DEF declares wildcard VDD on vdd and VSS on vss. The repair script
-uses those declarations and requires exact agreement of all 15,936 instance
-names and cell masters before writing a corrected export.
+The final powered export has been compared against a fresh Magic extraction
+of the submitted canonical GDS using the official GF180 CDL and Netgen setup.
+All 15,936 instances match the final routed DEF by name and cell master.
 
-The `main` branch already received a supply/well-pin correction in commit
-`3916a8ff03a3f3239df0dcc4047458c25c2495de` on December 11. This update preserves
-that netlist, verifies its VDD/VSS connections against the routed DEF, and adds
-validation guards. The issue description still links to `master`, which was
-observed to retain the previous incomplete export on December 19. Reviewers
-should pull `main` and use its powered netlist and configuration together.
+The earlier December 11 correction on main restored VDD/VSS on 8,564
+instances. This fresh run additionally found missing well pins on 268 physical
+cells (starting with PHY_0). These now explicitly connect VNW(vdd) and VPW(vss)
+where required by each cell's official CDL definition and the DEF's wildcard
+well-net declarations. Filltie cells only declare VDD/VSS and are unchanged.
+Every original signal connection and cell instance is preserved.
 
-Validation performed:
+Fresh results and provenance are in `2026-12-19/`:
 
-- All 15,936 instances now explicitly connect VDD(vdd) and VSS(vss).
-- Every original non-supply connection and every instance/master is preserved.
-- Reapplying the repair produces identical content.
-- Missing supplies, conflicting supplies, and DEF instance/master differences
-  are rejected.
-- The LVS Verilog-to-SPICE converter no longer silently supplies absent pins.
-- The flow checks the entire powered export against the final DEF.
+- `magic_extract.log`: extraction of the unchanged submitted GDS.
+- `netgen.log`: final unique match, 5,362 top-level devices and 5,367 nets
+  on each side. Standard cells are checked hierarchically at transistor level.
+- `comp_final.out`: detailed cell comparisons and equivalent top-level pin lists.
+- `inputs.json`: hashes of the exact verified inputs and tool/PDK versions.
+- `netgen.complete` and `extraction.complete`: fresh completion markers.
 
-This is DEF-backed validation of the existing export, not a fresh OpenROAD
-database export. No layout or PDN geometry was changed. Canonical GDS SHA-256:
-`86ddf6632c6b5ce20c446bf1c9d8382fe6b4a6f62f8a2c8058507f67d50ccef2`.
+Tools: Magic 8.3.664; Netgen 1.5.321; GF180 PDK version
+`54435919abffb937387ec956209f9cf5fd2dfbee`, variant gf180mcuD.
+The existing installed Docker EDA image and complete Ciel cache were used.
 
-Fresh Magic extraction and Netgen LVS could not be run on this Windows host:
-OpenROAD, Magic, Netgen and the GF180 standard-cell CDL are unavailable; WSL
-has only docker-desktop and the Docker engine is not running. Existing LVS
-logs and completion markers predate this correction and are not evidence
-for this corrected export. Bailey reported his own local correction passes
-LVS in issue #51; that result is separate from our pending verification.
+The converter rejects missing required pins rather than inventing connections.
+The DEF validator accepts official CDL input to enforce cell-specific supply
+and well pins. Missing/conflicting supplies, wrong cell masters and undeclared
+pins are rejected. Coupling capacitance extraction is disabled for LVS; this
+avoids unnecessary parasitic generation without changing connectivity.
 
-Before final submission, run fresh extraction from the submitted GDS and
-`reports/lvs/run_lvs_final.tcl` with the official PDK, and publish the new log
-and comparison with the corrected netlist. Do not reroute or regenerate GDS
-merely to repair this export. Physical PDN strength remains an open concern
-from Bailey's review and requires separate layout changes and verification.
-
-Check the repaired export:
+Reproduce on a configured EDA host:
 
 ```sh
-python3 scripts/repair_powered_netlist.py \
-  --verilog pnr/nanocgra_lite_3x3_opt.pnr.pwr.v \
-  --def-file pnr/nanocgra_lite_3x3_opt.def --check
+export UPRJ_ROOT=/path/to/Chip-Orchestra
+export PDK_ROOT=/path/to/pdks
+sh "$UPRJ_ROOT/output/nanocgra_lite_3x3_opt/scripts/run_lvs_only.sh"
 ```
+
+This isolates extraction from historical reports and does not reroute the design.
+No GDS or PDN geometry changed. Canonical GDS SHA-256:
+`86ddf6632c6b5ce20c446bf1c9d8382fe6b4a6f62f8a2c8058507f67d50ccef2`.
+LVS checks connectivity; Bailey's concern about narrow physical PDN connections
+remains separate and is not resolved by this export correction.

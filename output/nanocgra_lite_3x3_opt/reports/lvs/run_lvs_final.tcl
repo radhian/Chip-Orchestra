@@ -26,8 +26,8 @@ if {![file exists $source] || [file size $source] == 0} { error "powered-Verilog
 set circuit1 [readnet spice $layout]
 # The source hierarchy is deterministically generated from the powered gate-level
 # Verilog; official PDK CDL supplies standard-cell transistor definitions.
-set circuit2 [readnet spice $source]
-readnet spice $cells_source $circuit2
+set circuit2 [readnet spice $cells_source]
+readnet spice $source $circuit2
 lvs "$circuit1 NanoCGRA_Lite" "$circuit2 NanoCGRA_Lite" $setup $output
 file delete -force $cells_source
 set fh [open $output r]

@@ -24,11 +24,16 @@ if pwr.is_file():
         errors.append("powered netlist has no NanoCGRA_Lite module")
     if len(text) < 10000 or ".VDD(vdd)" not in text or ".VSS(vss)" not in text:
         errors.append("powered netlist is not populated with explicit PG-connected cells")
-    result = subprocess.run([
+    command = [
         sys.executable, str(pkg / "scripts/repair_powered_netlist.py"),
         "--verilog", str(pwr), "--def-file",
         str(pkg / "pnr/nanocgra_lite_3x3_opt.def"), "--check",
-    ], capture_output=True, text=True)
+    ]
+    if os.environ.get("PDK_ROOT"):
+        command.extend(["--cdl", str(Path(os.environ["PDK_ROOT"]) / "gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/cdl/gf180mcu_fd_sc_mcu7t5v0.cdl")])
+    else:
+        errors.append("PDK_ROOT is required for cell-specific supply/well-pin validation")
+    result = subprocess.run(command, capture_output=True, text=True)
     if result.returncode:
         errors.append("powered netlist supply validation failed: " + result.stderr.strip())
 flow = (pkg / "pnr/flow.tcl").read_text()

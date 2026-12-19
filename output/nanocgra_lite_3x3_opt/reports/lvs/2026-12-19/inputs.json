@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-19",
+  "based_on_commit": "ca98b8758949cad019d114094096f1e111c9779e",
+  "result": "Circuits match uniquely.",
+  "top_level_devices_each": 5362,
+  "top_level_nets_each": 5367,
+  "pdk_version": "54435919abffb937387ec956209f9cf5fd2dfbee",
+  "magic_version": "8.3.664",
+  "netgen_version": "1.5.321",
+  "physical_cells_with_added_well_pins": 268,
+  "inputs": {
+    "gds/nanocgra_lite_3x3_opt.gds": "86ddf6632c6b5ce20c446bf1c9d8382fe6b4a6f62f8a2c8058507f67d50ccef2",
+    "pnr/nanocgra_lite_3x3_opt.pnr.pwr.v": "ad9dc9ed47aef8dc7db609700a7581e90b33e38ea455c6f3a1663785df0e6ad8",
+    "reports/lvs/extract_gds.tcl": "a3a6ea5157c6351641649b40ee5058e78230a28be55e3edb2bfa9e6ad73f0c61",
+    "reports/lvs/run_lvs_final.tcl": "738cb64c2b3aeb8282f0097ccbec81a230279cf158f1a051b81a3d5a81ffc387",
+    "reports/lvs/normalize_magic_devices.py": "eccbb19bde1197fa1555245bde551c464aa3c24d32bd33e6b27fd90b2be1b407",
+    "reports/lvs/verilog_to_lvs_spice.py": "a7e293c4885e6c9a0ff9d2ad1c5aec5ac7cfaad70ca7f3ee840e57b16a0b03ce",
+    "scripts/run_lvs_only.sh": "daaf4f2c55279c86f278c1ebc3cffaebb46e1e4979d98241eda6f2bea283d40f"
+  },
+  "hash_normalization": "Text inputs are normalized to LF line endings; GDS bytes are unchanged."
+}

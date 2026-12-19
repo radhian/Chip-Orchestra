@@ -20,6 +20,7 @@ gds read $gds_file
 load NanoCGRA_Lite
 select top cell
 extract no capacitance
+extract no coupling
 extract do local
 extract all
 ext2spice lvs

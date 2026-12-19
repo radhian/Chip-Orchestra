@@ -45668,541 +45668,1077 @@ module NanoCGRA_Lite (clk,
     .VPW(vss),
     .VSS(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_0 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_1 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_2 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_3 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_4 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_5 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_6 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_7 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_8 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_9 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_10 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_11 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_12 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_13 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_14 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_15 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_16 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_17 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_18 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_19 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_20 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_21 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_22 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_23 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_24 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_25 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_26 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_27 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_28 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_29 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_30 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_31 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_32 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_33 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_34 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_35 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_36 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_37 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_38 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_39 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_40 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_41 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_42 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_43 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_44 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_45 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_46 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_47 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_48 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_49 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_50 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_51 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_52 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_53 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_54 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_55 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_56 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_57 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_58 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_59 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_60 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_61 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_62 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_63 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_64 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_65 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_66 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_67 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_68 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_69 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_70 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_71 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_72 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_73 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_74 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_75 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_76 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_77 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_78 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_79 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_80 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_81 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_82 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_83 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_84 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_85 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_86 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_87 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_88 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_89 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_90 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_91 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_92 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_93 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_94 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_95 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_96 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_97 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_98 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_99 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_100 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_101 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_102 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_103 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_104 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_105 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_106 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_107 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_108 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_109 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_110 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_111 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_112 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_113 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_114 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_115 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_116 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_117 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_118 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_119 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_120 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_121 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_122 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_123 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_124 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_125 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_126 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_127 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_128 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_129 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_130 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_131 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_132 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_133 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_134 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_135 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_136 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_137 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_138 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_139 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_140 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_141 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_142 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_143 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_144 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_145 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_146 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_147 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_148 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_149 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_150 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_151 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_152 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_153 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_154 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_155 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_156 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_157 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_158 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_159 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_160 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_161 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_162 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_163 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_164 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_165 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_166 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_167 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_168 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_169 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_170 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_171 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_172 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_173 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_174 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_175 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_176 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_177 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_178 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_179 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_180 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_181 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_182 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_183 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_184 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_185 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_186 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_187 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_188 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_189 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_190 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_191 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_192 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_193 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_194 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_195 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_196 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_197 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_198 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_199 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_200 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_201 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_202 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_203 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_204 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_205 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_206 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_207 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_208 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_209 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_210 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_211 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_212 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_213 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_214 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_215 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_216 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_217 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_218 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_219 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_220 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_221 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_222 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_223 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_224 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_225 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_226 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_227 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_228 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_229 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_230 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_231 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_232 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_233 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_234 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_235 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_236 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_237 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_238 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_239 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_240 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_241 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_242 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_243 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_244 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_245 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_246 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_247 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_248 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_249 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_250 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_251 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_252 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_253 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_254 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_255 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_256 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_257 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_258 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_259 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_260 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_261 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_262 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_263 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_264 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_265 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_266 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__endcap PHY_267 (.VDD(vdd),
-    .VSS(vss));
+    .VSS(vss),
+    .VNW(vdd),
+    .VPW(vss));
  gf180mcu_fd_sc_mcu7t5v0__filltie TAP_268 (.VDD(vdd),
     .VSS(vss));
  gf180mcu_fd_sc_mcu7t5v0__filltie TAP_269 (.VDD(vdd),
