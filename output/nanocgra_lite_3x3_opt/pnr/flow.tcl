@@ -163,6 +163,7 @@ capture_report [file join $RPT pg_vss.rpt] { check_power_grid -net vss }
 write_marker [file join $RPT pg_checks.complete] "PG_CHECKS_COMPLETED"
 
 write_verilog [file join $OUT pnr nanocgra_lite_3x3_opt.pnr.v]
+run_global_connect
 write_verilog -include_pwr_gnd [file join $OUT pnr nanocgra_lite_3x3_opt.pnr.pwr.v]
 write_def [file join $OUT pnr nanocgra_lite_3x3_opt.def]
 if {[llength [info commands write_db]]} {
@@ -182,5 +183,8 @@ exec python3 [file join $OUT pnr connect_d04_pg.py] \
     [file join $OUT pnr nanocgra_lite_3x3_opt.def]
 exec python3 [file join $OUT pnr check_d04_pg.py] \
     [file join $OUT pnr nanocgra_lite_3x3_opt.def]
+exec python3 [file join $OUT scripts repair_powered_netlist.py] \
+    --verilog [file join $OUT pnr nanocgra_lite_3x3_opt.pnr.pwr.v] \
+    --def-file [file join $OUT pnr nanocgra_lite_3x3_opt.def] --check
 write_marker [file join $RPT flow.complete] "OPENROAD_FLOW_COMPLETED"
 puts "FLOW_DONE"

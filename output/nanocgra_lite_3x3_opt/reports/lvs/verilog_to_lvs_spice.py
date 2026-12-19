@@ -95,10 +95,6 @@ def main() -> None:
         for pin in pins:
             if pin in connections:
                 ordered.append(find(connections[pin]))
-            elif pin in {"VDD", "VNW"}:
-                ordered.append("vdd")
-            elif pin in {"VSS", "VPW"}:
-                ordered.append("vss")
             else:
                 raise SystemExit(f"instance {instance} ({cell}) has no connection for required pin {pin}")
         output.append("X" + normalize(instance) + " " + " ".join(ordered) + " " + cell)
