@@ -1,5 +1,10 @@
 # D04 LVS Status
 
+> December 19, 2026: The pass documented below is historical and predates the
+> December powered-netlist correction. Fresh LVS for the current export remains
+> pending. See `powered_netlist_correction_2026-12-19.md` for current validation
+> and limitations; do not use the older pass as signoff for the corrected export.
+
 Date: 2026-09-03  
 Design: `output/nanocgra_lite_3x3_opt`  
 Top: `NanoCGRA_Lite`

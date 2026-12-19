@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import os
+import subprocess
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -23,6 +24,13 @@ if pwr.is_file():
         errors.append("powered netlist has no NanoCGRA_Lite module")
     if len(text) < 10000 or ".VDD(vdd)" not in text or ".VSS(vss)" not in text:
         errors.append("powered netlist is not populated with explicit PG-connected cells")
+    result = subprocess.run([
+        sys.executable, str(pkg / "scripts/repair_powered_netlist.py"),
+        "--verilog", str(pwr), "--def-file",
+        str(pkg / "pnr/nanocgra_lite_3x3_opt.def"), "--check",
+    ], capture_output=True, text=True)
+    if result.returncode:
+        errors.append("powered netlist supply validation failed: " + result.stderr.strip())
 flow = (pkg / "pnr/flow.tcl").read_text()
 
 def pin_geometry(path):
